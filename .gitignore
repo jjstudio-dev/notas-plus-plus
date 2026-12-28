@@ -1,0 +1,8 @@
+# Este repositorio no contiene código. Los APK se publican en Releases.
+*
+!.gitignore
+!README.md
+!LICENSE.md
+!NOTICE
+!fotos/
+!fotos/*.png
